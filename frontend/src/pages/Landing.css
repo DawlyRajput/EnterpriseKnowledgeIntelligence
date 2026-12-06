@@ -1,0 +1,6 @@
+.landing-page {
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 90% 8%, #e0f8eb 0%, transparent 29%),
+    #f8fbf9;
+}
